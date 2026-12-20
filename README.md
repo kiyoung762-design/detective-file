@@ -46,7 +46,7 @@
 | 파일 | 설명 |
 |---|---|
 | `index.html` | 앱 본체 (목록·피드·분할·좋아요·시청 기록·공유·전체화면) |
-| `data/videos.json` | 목록 `[{id, title, channel, tag, ar, len, desc}]` — `id`는 유튜브 11자리, `ar`은 종횡비, `len`은 초, `desc`는 원문 설명에서 홍보를 걷어낸 앞 140자(없으면 빈 값) |
+| `data/videos.json` | 목록 `[{id, title, channel, tag, ar, len, desc}]` — `id`는 유튜브 11자리, `ar`은 종횡비, `len`은 초, `desc`는 원문 설명에서 홍보를 걷어낸 앞 140자(없으면 빈 값 · 76편 중 41편에 채움 — 샌드박스 유튜브 차단 시 채널 RSS·검색 원문 발췌로 대체) |
 | `thumbs/<id>.webp` | 유튜브 썸네일에서 검은 레터박스를 잘라낸 미리보기 |
 | `tools/thumbs.py` | 썸네일 다시 만들기 (`python3 tools/thumbs.py` 또는 `... 영상ID`) |
 | `tools/collect.py` | 새 명탐정 영상 모으기 — `--report`, 후보 모으기, `--apply FILE`(임베드 검증 통과분 반영) |
